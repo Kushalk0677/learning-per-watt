@@ -1,0 +1,193 @@
+{
+  "_instructions": "This file defines pre-written tests for research topics. Add your own topic blocks following this format. 'answers' uses 0-based index for MCQ (0=A, 1=B, 2=C, 3=D). short_answer questions are graded by the AI and reviewed by researcher.",
+
+  "photosynthesis": {
+    "topic_label": "Photosynthesis",
+    "subject": "Science",
+    "grade_level": "9-10",
+    "questions": [
+      {
+        "id": "PS_01",
+        "type": "mcq",
+        "text": "What is the primary pigment in plants that captures sunlight for photosynthesis?",
+        "options": ["Carotenoid", "Chlorophyll", "Melanin", "Haemoglobin"],
+        "answer": 1,
+        "marks": 1
+      },
+      {
+        "id": "PS_02",
+        "type": "mcq",
+        "text": "Which of the following is the correct overall equation for photosynthesis?",
+        "options": [
+          "CO₂ + H₂O → Glucose + O₂",
+          "Glucose + O₂ → CO₂ + H₂O",
+          "6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂",
+          "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O"
+        ],
+        "answer": 2,
+        "marks": 1
+      },
+      {
+        "id": "PS_03",
+        "type": "mcq",
+        "text": "In which part of the plant cell does photosynthesis take place?",
+        "options": ["Mitochondria", "Nucleus", "Chloroplast", "Vacuole"],
+        "answer": 2,
+        "marks": 1
+      },
+      {
+        "id": "PS_04",
+        "type": "mcq",
+        "text": "Which gas is released as a by-product of photosynthesis?",
+        "options": ["Carbon dioxide", "Nitrogen", "Oxygen", "Hydrogen"],
+        "answer": 2,
+        "marks": 1
+      },
+      {
+        "id": "PS_05",
+        "type": "mcq",
+        "text": "What are the two main stages of photosynthesis?",
+        "options": [
+          "Oxidation and Reduction",
+          "Light-dependent and Light-independent reactions",
+          "Aerobic and Anaerobic stages",
+          "Absorption and Emission stages"
+        ],
+        "answer": 1,
+        "marks": 1
+      },
+      {
+        "id": "PS_06",
+        "type": "mcq",
+        "text": "Which factor does NOT directly affect the rate of photosynthesis?",
+        "options": ["Light intensity", "CO₂ concentration", "Temperature", "Soil pH"],
+        "answer": 3,
+        "marks": 1
+      },
+      {
+        "id": "PS_07",
+        "type": "mcq",
+        "text": "The light-independent reactions of photosynthesis are also known as:",
+        "options": ["The Krebs Cycle", "Glycolysis", "The Calvin Cycle", "Electron transport chain"],
+        "answer": 2,
+        "marks": 1
+      },
+      {
+        "id": "PS_08",
+        "type": "short_answer",
+        "text": "Explain why leaves appear green and how this relates to the process of photosynthesis.",
+        "model_answer": "Leaves appear green because chlorophyll absorbs red and blue light for photosynthesis but reflects green light back to our eyes. Chlorophyll is the primary pigment that captures light energy to drive the photosynthesis reactions.",
+        "marks": 3,
+        "keywords": ["chlorophyll", "reflects", "green light", "absorbs", "red", "blue"]
+      },
+      {
+        "id": "PS_09",
+        "type": "short_answer",
+        "text": "A student puts a plant in a dark room for 24 hours. Predict and explain what happens to the rate of photosynthesis.",
+        "model_answer": "The rate of photosynthesis would drop to near zero. Light is a required input for the light-dependent reactions which produce ATP and NADPH. Without light energy, the plant cannot split water molecules or energise electrons, so glucose cannot be produced.",
+        "marks": 3,
+        "keywords": ["light", "decreases", "zero", "light-dependent", "ATP", "glucose"]
+      },
+      {
+        "id": "PS_10",
+        "type": "short_answer",
+        "text": "Compare the inputs and outputs of photosynthesis and cellular respiration. What is the relationship between these two processes?",
+        "model_answer": "Photosynthesis inputs: CO₂, H₂O, light energy. Outputs: glucose, O₂. Respiration inputs: glucose, O₂. Outputs: CO₂, H₂O, ATP. They are complementary/reverse processes — the outputs of one are the inputs of the other, creating a cycle of energy and matter in ecosystems.",
+        "marks": 4,
+        "keywords": ["CO2", "oxygen", "glucose", "water", "reverse", "respiration", "cycle"]
+      }
+    ],
+    "total_marks": 17,
+    "time_limit_minutes": 20
+  },
+
+  "newtons_laws": {
+    "topic_label": "Newton's Laws of Motion",
+    "subject": "Physics",
+    "grade_level": "9-10",
+    "questions": [
+      {
+        "id": "NL_01",
+        "type": "mcq",
+        "text": "Newton's First Law of Motion states that an object at rest will remain at rest unless acted upon by:",
+        "options": ["Gravity", "A net external force", "Friction only", "An internal force"],
+        "answer": 1,
+        "marks": 1
+      },
+      {
+        "id": "NL_02",
+        "type": "mcq",
+        "text": "A 5 kg object experiences a net force of 20 N. What is its acceleration?",
+        "options": ["0.25 m/s²", "4 m/s²", "25 m/s²", "100 m/s²"],
+        "answer": 1,
+        "marks": 1
+      },
+      {
+        "id": "NL_03",
+        "type": "mcq",
+        "text": "Which of Newton's Laws explains why you lurch forward when a car brakes suddenly?",
+        "options": ["First Law (Inertia)", "Second Law (F=ma)", "Third Law (Action-Reaction)", "Law of Gravitation"],
+        "answer": 0,
+        "marks": 1
+      },
+      {
+        "id": "NL_04",
+        "type": "mcq",
+        "text": "According to Newton's Third Law, when a gun fires a bullet forward, the gun:",
+        "options": ["Stays still due to its mass", "Moves forward with the bullet", "Recoils backward with equal force", "Experiences no force"],
+        "answer": 2,
+        "marks": 1
+      },
+      {
+        "id": "NL_05",
+        "type": "mcq",
+        "text": "If the mass of an object doubles and the force stays the same, what happens to acceleration?",
+        "options": ["It doubles", "It stays the same", "It halves", "It quadruples"],
+        "answer": 2,
+        "marks": 1
+      },
+      {
+        "id": "NL_06",
+        "type": "mcq",
+        "text": "Which property of an object describes its resistance to changes in motion?",
+        "options": ["Velocity", "Inertia", "Momentum", "Weight"],
+        "answer": 1,
+        "marks": 1
+      },
+      {
+        "id": "NL_07",
+        "type": "mcq",
+        "text": "A 10 N force acts on a 2 kg object. What is the acceleration?",
+        "options": ["0.2 m/s²", "5 m/s²", "20 m/s²", "12 m/s²"],
+        "answer": 1,
+        "marks": 1
+      },
+      {
+        "id": "NL_08",
+        "type": "short_answer",
+        "text": "Explain why passengers in a car feel pushed back into their seats when the car accelerates rapidly. Which of Newton's Laws applies?",
+        "model_answer": "Newton's First Law (inertia) — the passenger's body tends to stay at rest while the car seat accelerates forward, pushing them back. The passenger's body resists the change in velocity, creating the sensation of being pushed back.",
+        "marks": 3,
+        "keywords": ["inertia", "first law", "rest", "accelerates", "resist"]
+      },
+      {
+        "id": "NL_09",
+        "type": "short_answer",
+        "text": "A rocket in space fires its engines. Explain how it moves using Newton's Third Law.",
+        "model_answer": "The rocket expels hot gas backward (action force). By Newton's Third Law, the gas exerts an equal and opposite reaction force on the rocket, pushing it forward. In space there is no friction or air resistance, so this is the only force needed.",
+        "marks": 3,
+        "keywords": ["action", "reaction", "equal", "opposite", "gas", "forward", "backward"]
+      },
+      {
+        "id": "NL_10",
+        "type": "short_answer",
+        "text": "A 3 kg book rests on a table. Draw a free body diagram in words and identify all forces. Is this system in equilibrium? Explain using Newton's Laws.",
+        "model_answer": "Forces: Weight (gravity) = 3×9.8 = 29.4 N downward; Normal force from table = 29.4 N upward. Net force = 0, so acceleration = 0. By Newton's First Law, the book remains at rest — this is static equilibrium. Newton's Second Law confirms: F=ma → 0=3×a → a=0.",
+        "marks": 4,
+        "keywords": ["weight", "normal force", "equilibrium", "net force zero", "acceleration", "first law"]
+      }
+    ],
+    "total_marks": 17,
+    "time_limit_minutes": 20
+  }
+}
